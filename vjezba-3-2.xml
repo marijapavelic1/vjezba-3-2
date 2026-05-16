@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Narudzba>
+    
+    <Ime>Marko</Ime>
+    <Prezime>Maric</Prezime>
+
+    <MjestoStanovanja>
+        <Adresa>Ilica 15</Adresa>
+        <Grad>Zagreb</Grad>
+        <Drzava>Hrvatska</Drzava>
+    </MjestoStanovanja>
+
+    <NaruceniArtikl>
+        <Naziv>Slusalice</Naziv>
+        <Kolicina>2</Kolicina>
+        <Cijena>50</Cijena>
+    </NaruceniArtikl>
+
+</Narudzba>
